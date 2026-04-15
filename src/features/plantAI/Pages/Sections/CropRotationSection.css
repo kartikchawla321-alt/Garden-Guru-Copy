@@ -1,0 +1,55 @@
+/* Animation */
+.fade-animation {
+  animation: fadeSlideUp 0.4s ease-out;
+}
+
+/* Header Icon */
+.icon-yellow {
+  background: #ffb300;
+}
+
+/* Grid Layout */
+.rotation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Card Variants */
+.card-yellow {
+  background: #fffde7;
+  border-color: #fff59d;
+}
+
+.card-green {
+  background: #f1f8e9;
+  border-color: #c5e1a5;
+}
+
+.card-blue {
+  background: #e8eaf6;
+  border-color: #9fa8da;
+}
+
+/* Titles */
+.title-yellow {
+  color: #f57f17;
+  margin: 0.5rem 0;
+}
+
+.title-green {
+  color: #33691e;
+  margin: 0.5rem 0;
+}
+
+.title-blue {
+  color: #283593;
+  margin: 0.5rem 0;
+}
+
+/* Text */
+.card-text {
+  font-size: 0.75rem;
+  color: #616161;
+}
